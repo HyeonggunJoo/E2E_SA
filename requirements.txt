@@ -1,0 +1,8 @@
+python==3.9.12
+torch==1.12.1+cu113
+torchvision==0.13.1
+numpy=1.21.5
+matplotlib==3.5.1
+tqdm=4.64.0
+Pillow=9.0.1
+typing_extensions==4.1.1
