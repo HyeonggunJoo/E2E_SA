@@ -50,7 +50,9 @@ bash E2ESA.sh
 
 ## Acknowledgment
 
-This project includes code originally developed by Ashwin R Jadhav at https://github.com/AshwinRJ/Federated-Learning-PyTorch
+This project includes code originally developed by Ashwin R Jadhav
+(https://github.com/AshwinRJ/Federated-Learning-PyTorch), released
+under the MIT License.
 
 
 ## Citation
